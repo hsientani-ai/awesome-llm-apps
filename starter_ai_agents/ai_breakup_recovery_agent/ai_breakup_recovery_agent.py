@@ -83,7 +83,7 @@ def initialize_agents(api_key: str) -> tuple[Agent, Agent, Agent, Agent]:
 # Set page config and UI elements
 st.set_page_config(
     page_title="💔 Breakup Recovery Squad",
-    page_icon="💔",
+    page_icon="💔.",
     layout="wide"
 )
 
